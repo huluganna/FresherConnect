@@ -1,0 +1,27 @@
+
+# Node.js
+node_modules/
+npm-debug.log*
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+.packages
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Generated files
+dist/
+coverage/
+*.log
